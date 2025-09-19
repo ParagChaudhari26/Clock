@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+}
+
+#root{
+    font-size: 150px;
+    font-family: cursive;
+
+    background: hsla(344, 97%, 63%, 1);
+    background: linear-gradient(90deg, hsla(344, 97%, 63%, 1) 0%, hsla(232, 90%, 59%, 1) 100%);
+    background: -moz-linear-gradient(90deg, hsla(344, 97%, 63%, 1) 0%, hsla(232, 90%, 59%, 1) 100%);
+    background: -webkit-linear-gradient(90deg, hsla(344, 97%, 63%, 1) 0%, hsla(232, 90%, 59%, 1) 100%);
+    filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#FC4778", endColorstr="#3952F5", GradientType=1 );
+
+
+    padding:45px;
+    border-radius: 35px;
+    border: 10px solid wheat;
+
+}
+
+#date {
+    font-size: 50px;
+    font-family:monospace;
+    margin-top: 10px;
+
+    background: hsla(239, 100%, 67%, 1);
+background: linear-gradient(90deg, hsla(239, 100%, 67%, 1) 0%, hsla(187, 100%, 89%, 1) 100%);
+background: -moz-linear-gradient(90deg, hsla(239, 100%, 67%, 1) 0%, hsla(187, 100%, 89%, 1) 100%);
+background: -webkit-linear-gradient(90deg, hsla(239, 100%, 67%, 1) 0%, hsla(187, 100%, 89%, 1) 100%);
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#595CFF", endColorstr="#C6F8FF", GradientType=1 );
+
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    border: 10px solid rgb(26, 10, 75);
+    border-radius: 20px;
+
+
+
+}
+
+#parent {
+    height: 729px;
+    background-image: url(./1330715\ \(1\).png);
+    background-size: cover;
+    border-image: fill;    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
